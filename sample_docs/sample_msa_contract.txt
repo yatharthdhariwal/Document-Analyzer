@@ -1,0 +1,20 @@
+MASTER SERVICES AGREEMENT (2026)
+
+This Master Services Agreement ("Agreement") is entered into as of January 15, 2026, by and between Acme Technologies Inc., located at 450 Mission Street, San Francisco, CA 94105 ("Provider"), and Globex Solutions LLC ("Client").
+
+1. SCOPE OF SERVICES
+Provider shall deliver an enterprise AI document intelligence platform including OCR, semantic search, and automated reporting. Phase 1 deployment must be completed no later than March 30, 2026.
+
+2. FINANCIAL TERMS AND OBLIGATIONS
+Client agrees to pay a total contract fee of $240,000 USD, billed as $120,000 upon signing and $120,000 upon Phase 1 acceptance. Payment terms are Net 30 days. Late payments incur a 1.5% monthly late fee.
+
+3. TERM AND TERMINATION
+This Agreement shall remain in effect for a term of 24 months unless terminated earlier with 30 days written notice.
+
+4. INDEMNIFICATION AND LIMITATION OF LIABILITY
+Provider shall indemnify Client against third-party intellectual property claims. Provider's maximum liability shall not exceed $240,000.
+
+5. CONFIDENTIALITY AND COMPLIANCE
+Both parties shall protect Confidential Information and maintain SOC 2 and GDPR compliance with AES-256 encryption.
+
+Contact: Dr. Sarah Chen (legal@acmetech.com, +1-415-555-0148).

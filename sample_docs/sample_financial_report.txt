@@ -1,0 +1,11 @@
+Q1 2026 ENTERPRISE FINANCIAL & OPERATIONS REPORT
+
+Executive Summary
+Globex Solutions LLC achieved strong revenue growth in Q1 2026, with total revenue reaching $4,850,000 (an 18.4% increase year-over-year). Operating expenses were $3,120,000, yielding an EBITDA of $1,730,000.
+
+Key Findings & Risks
+1. Enterprise SaaS adoption increased across North America and Europe.
+2. Risk Indicator: Legacy vendor agreements contain unlimited liability exposure and auto-renewal lock-in clauses that require legal renegotiation before June 15, 2026.
+3. Technical Infrastructure: System uptime reached 99.95% SLA with 42 ms median API latency.
+
+Prepared by: Marcus Vance, VP of Finance (marcus.vance@globex.io).
